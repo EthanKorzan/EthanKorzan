@@ -1,5 +1,9 @@
 ## Hi there 👋
 <img src="koi/koi.gif" width="256" alt="My koi" />
+<img src="koi/koi.gif" width="100%" alt="My koi" />
+
+<!-- koi-line:start -->
+<!-- koi-line:end -->
 
 <!--
 **EthanKorzan/EthanKorzan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
