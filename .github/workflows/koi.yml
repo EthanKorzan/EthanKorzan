@@ -19,7 +19,7 @@ jobs:
 
       - uses: yalongwastaken/git-koi@v1
         with:
-          body: asagi
+          body: tea
           size: 768x256
           scale: 1
           output-dir: koi
