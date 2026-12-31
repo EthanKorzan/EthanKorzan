@@ -2,7 +2,7 @@
 <img src="koi/koi.gif" width="100%" alt="My koi" />
 
 <!-- koi-line:start -->
-cruise today · 1-week streak · 3 contributions
+cruise today · 1-week streak · 14 contributions
 <!-- koi-line:end -->
 
 <!--
